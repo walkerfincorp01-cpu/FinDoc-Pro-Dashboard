@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FinDoc Pro Dashboard",
+  "description": "An all-in-one professional dashboard for financial calculations, invoice generation, document conversion, and currency tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
