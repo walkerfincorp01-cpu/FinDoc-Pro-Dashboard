@@ -9,6 +9,7 @@ import {
   Menu,
   X
 } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { TabType } from './types';
 import EMICalculator from './components/EMICalculator';
 import InvoiceGenerator from './components/InvoiceGenerator';
@@ -103,6 +104,7 @@ const App: React.FC = () => {
           {renderContent()}
         </div>
       </main>
+      <SpeedInsights />
     </div>
   );
 };
